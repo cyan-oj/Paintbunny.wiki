@@ -2,7 +2,7 @@
 
 Sample Homepage State
 
-```javascript
+```
 {
   entities: {
     drawings: {
@@ -50,7 +50,7 @@ Sample Homepage State
 
 Sample Image View State
 
-```javascript
+```
 {
   entities: {
     drawing: {
