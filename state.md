@@ -1,7 +1,8 @@
 # Sample State
 
 Sample Homepage State
-```json
+
+```javascript
 {
   entities: {
     drawings: {
@@ -48,7 +49,8 @@ Sample Homepage State
 ```
 
 Sample Image View State
-```json
+
+```javascript
 {
   entities: {
     drawing: {
