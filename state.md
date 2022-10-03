@@ -1,4 +1,5 @@
 # Sample State
+
 Sample Homepage State
 ```json
 {
@@ -59,26 +60,47 @@ Sample Image View State
     users: {
       5: {
         id: 5,
-        username: 
-      }
+        username: "good_dog", 
+        imgUrl: "oneprofilePicUrl.pix.internet" 
+      },
       14: {
-
+        id: 14,
+        username: "wet_tarp", 
+        imgUrl: "fourprofilePicUrl.pix.internet" 
       }
     },
     comments: {
-
+      400: {
+        id: 400,
+        authorId: 5,
+        body: "bark bark"
+      },
+      402: {
+        id: 402,
+        authorId: 14,
+        imgUrl: "onecommentImageUrl.pix.internet"
+      },
+      417: {
+        id: 417,
+        authorId: 5,
+        imgUrl: "twocommentImageUrl.pix.internet"
+      }
     },
     favorites: {
-
+      27: {
+        faverId: 14
+      },
+      50: {
+        faverId: 7
+      }
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-
+    makeComment: ["comment body cannot be blank"]
   },
   session: { currentUserId: 3 }
 }
-
 ```
