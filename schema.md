@@ -32,6 +32,7 @@
 - index on `artist_id`
 - `belongs_to artist`
 - `has_many coments`
+- `has_many favorites`
 
 ## `comments`
 
