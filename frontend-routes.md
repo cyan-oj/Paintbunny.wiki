@@ -8,13 +8,16 @@
 - ```/signup```
    - ```SessionForm```
 - ```/watched```
-   - ```FilteredIndex```
+   - ```DrawingIndex```
       - ```DrawingIndexItem```
 - ```/users/:userId```
    - ```UserAbout```
    - ```UserFeature```
       - ```DrawingIndexItem```
    - ```UserGallery```
+      - ```DrawingIndexItem```
+- ```/user/:id/favorites```
+   - ```DrawingIndex```
       - ```DrawingIndexItem```
 - ```/drawings/new```
     - ```DrawingForm```
