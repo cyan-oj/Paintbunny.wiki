@@ -1,0 +1,25 @@
+
+# Frontend Routes
+- ```/```
+   - ```DrawingIndex```
+      - ```DrawingIndexItem```
+- ```/login```
+   - ```SessionForm```
+- ```/signup```
+   - ```SessionForm```
+- ```/watched```
+   - ```FilteredIndex```
+      - ```DrawingIndexItem```
+- ```/users/:userId```
+   - ```UserAbout```
+   - ```UserFeature```
+      - ```DrawingIndexItem```
+   - ```UserGallery```
+      - ```DrawingIndexItem```
+- ```/drawings/new```
+    - ```DrawingForm```
+- ```/drawings/:drawingId```
+    - ```DrawingShow```
+    - ```CommentForm```
+- ```/drawings/:drawingId/edit```
+    - ```DrawingForm```

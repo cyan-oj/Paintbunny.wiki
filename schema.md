@@ -41,8 +41,8 @@
 | `id`         |  integer  | not null, primary key |
 | `author_id`  |  integer  | not null, indexed, foreign key |
 | `drawing_id` |  integer  | not null, indexed, foreign key |
-| `body`       | string    |             |
-| `img_url`   | string    |             |
+| `body`       | string    |                       |
+| `img_url`    | string    |                       |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
@@ -50,14 +50,14 @@
 - `drawing_id` references `drawing`
 - `belongs_to author`
 - `belongs_to drawing`
-require either body or img_url to not be null?
+- require either body or img_url to not be null?
 
 ## `favorites`
 
 | column name  | data type | details               |
 | :----------- | :-------: | :-------------------- |
 | `id`         |  integer  | not null, primary key |
-| `faver_id`  |  integer  | not null, indexed, foreign key |
+| `faver_id`   |  integer  | not null, indexed, foreign key |
 | `drawing_id` |  integer  | not null, indexed, foreign key |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
