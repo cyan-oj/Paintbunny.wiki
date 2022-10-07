@@ -1,4 +1,4 @@
-Welcome to the Paintbunny wiki!
+### Welcome to the [Paintbunny](https://github.com/cyan-oj/Paintbunny) wiki!
 
 # Paintbunny Docs
 
