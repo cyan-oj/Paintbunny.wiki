@@ -3,9 +3,9 @@
 - ```GET /``` - ```StaticPagesController#root```
 ## API Endpoints
 ```users```
-   - ```GET /api/users/``` - returns user information for drawings ancomments
-   - ```GET /api/users/``` - returns user's gallery page
+   - ```GET /api/users/``` - returns user information
    - ```POST /api/users``` - sign up
+
 ```session```
    - ```POST /api/session``` - log in
    - ```DELETE /api/session``` - log out
@@ -18,7 +18,6 @@
    - ```DELETE /api/drawings/:id``` - delete a drawing
 
 ```comments```
-   - ```GET /api/comment``` - return comments based on which drawing is being viewed
    - ```POST /api/comment``` - create comment
    - ```PATCH /api/comment/:id``` - update comment
    - ```DELETE /api/comment/:id``` - delete comment
