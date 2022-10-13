@@ -43,7 +43,6 @@
 | `author_id`  |  integer  | not null, indexed, foreign key |
 | `drawing_id` |  integer  | not null, indexed, foreign key |
 | `body`       | string    |                       |
-| `img_url`    | string    |                       |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
@@ -51,7 +50,6 @@
 - `drawing_id` references `drawing`
 - `belongs_to author`
 - `belongs_to drawing`
-- require either body or img_url to not be null?
 
 ## `favorites`
 
