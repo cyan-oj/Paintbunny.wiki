@@ -1,7 +1,5 @@
 # Sample State
 
-Sample Homepage State
-
 ```javascript
 {
   entities: {
@@ -10,19 +8,19 @@ Sample Homepage State
         id: 1,
         artistId: 5,
         imgUrl: "onesampleurl.pix.internet",
-        commentCount: 14
+        comments:[ 400, 417 ]
       },
       2: {
         id: 2,
         imgUrl: "twosampleurl.pix.internet",
         artistId: 22,
-        commentcount: 55
+        comments: []
       },
       3: {
         id: 3,
         imgUrl: "threesampleurl.pix.internet",
         artistId: 5,
-        commentCount: 3
+        comments: [ 1 ]
       }
     },
     users: {
@@ -37,40 +35,6 @@ Sample Homepage State
         imgUrl: "oneprofilePicUrl.pix.internet" 
       }
     },
-  },
-  ui: {
-    loading: true/false,
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 3 }
-}
-```
-
-Sample Image View State
-
-```javascript
-{
-  entities: {
-    drawing: {
-      id: 3,
-      artistId: 5,
-      imgUrl: "threesampleurl.pix.internet",
-      comments: [400, 402, 417]
-    },
-    users: {
-      5: {
-        id: 5,
-        username: "good_dog", 
-        imgUrl: "oneprofilePicUrl.pix.internet" 
-      },
-      14: {
-        id: 14,
-        username: "wet_tarp", 
-        imgUrl: "fourprofilePicUrl.pix.internet" 
-      }
-    },
     comments: {
       400: {
         id: 400,
@@ -79,7 +43,7 @@ Sample Image View State
       },
       402: {
         id: 402,
-        authorId: 14,
+        authorId: 22,
         imgUrl: "onecommentImageUrl.pix.internet"
       },
       417: {
@@ -90,19 +54,18 @@ Sample Image View State
     },
     favorites: {
       27: {
-        faverId: 14
+        faverId: 5
       },
       50: {
-        faverId: 7
+        faverId: 22
       }
-    }
-  },
+    },
   ui: {
-    loading: true/false
+    loading: true/false,
   },
   errors: {
-    makeComment: ["comment body cannot be blank"]
+    login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 3 }
+  session: { currentUserId: 2 }
 }
 ```
