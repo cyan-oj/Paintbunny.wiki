@@ -23,10 +23,8 @@ Paintbunny, a Paintberri clone. A modern Oekaki board.
 
 ### 5. Comments 
 - Logged in users can:
-  - add comments to the posts of other users
+  - add comments to the posts of other users using the built-in site painter
   - comments are visible on the view page of the post they were made under
-
-- Comments can be either text or drawn. Drawn comments are, like main posts, created with the site painter.
 
 ### 6. Favorites
 - Logged in users can favorite posts. The post creator can see who favorited the post and a count of total favorites, and the faver can view a gallery of their favorited posts.
